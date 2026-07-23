@@ -7,10 +7,18 @@ void main() {
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
 
+  final Color colorGreen = const Color(0xFF146C43);
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
+        bottomNavigationBar: BottomNavigationBar(
+          currentIndex: 1,
+          items: [
+            BottomNavigationBarItem(icon: Icon(Icons.home), label: 'home'),
+            BottomNavigationBarItem(icon: Icon(Icons.search), label: 'search'),
+          ],
+        ),
         appBar: AppBar(
           backgroundColor: Color(0xFF146C43),
           foregroundColor: Colors.white,
