@@ -170,10 +170,23 @@ class MainApp extends StatelessWidget {
                   ),
                 ],
               ),
+              SizedBox(height: 20),
+              ElevatedButton(
+                // style: ButtonStyle( backgroundColor:),
+                onPressed: onpressed,
+                child: Text(
+                  'Curtir conta',
+                  style: TextStyle(color: colorGreen),
+                ),
+              ),
             ],
           ),
         ),
       ),
     );
   }
+}
+
+void onpressed() {
+  print('pertou ');
 }
